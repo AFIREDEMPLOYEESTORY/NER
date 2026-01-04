@@ -1,0 +1,7 @@
+streamlit==1.41.1
+spacy==3.8.0
+torch
+transformers
+# Note: You also need to download the spaCy models:
+# python -m spacy download en_core_web_sm
+# python -m spacy download en_core_web_lg
